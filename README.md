@@ -19,6 +19,19 @@ Three pre-loaded CCTV scenarios: loitering near the perimeter fence, a masked in
 **3. Alert cascade**
 Triggered automatically after any threat detection. Tier 1 goes to the gate officer (immediate). Tier 2 escalates to estate management (2.5s). Tier 3 contacts emergency services (5s), with a dispatch message drafted by Claude in real time, specific to the incident.
 
+<table>
+  <tr>
+    <td><img src="docs/desktop-demo.gif" width="520" alt="Desktop walkthrough: a visitor is captured at the gate, the resident is notified, and the decision sets the gate status"></td>
+    <td><img src="docs/mobile-demo.gif" width="320" alt="Mobile walkthrough: the same visitor notification and approve or deny action on a phone"></td>
+  </tr>
+  <tr>
+    <td><sub>Desktop — visitor captured, resident notified, decision logged</sub></td>
+    <td><sub>Mobile — the same decision from the phone</sub></td>
+  </tr>
+</table>
+
+Full recordings: [pitch video](https://drive.google.com/file/d/1ApsQh_ikc4vUgjZIEsNqmDqkxkNCtg2q/view) · [desktop demo](https://drive.google.com/file/d/1RY5VfVs28fxrf4mhaliWR6YIQqj6TJmX/view) · [mobile demo](https://drive.google.com/file/d/1TtYpnSKkB3QhGviaKopKL-XNuwP7ruUO/view)
+
 ## Stack
 
 | Layer     | Technology                                               |
