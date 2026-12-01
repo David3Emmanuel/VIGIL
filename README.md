@@ -4,6 +4,15 @@
 
 A demo system that puts Claude's vision model at a Nigerian estate gate, handling visitor access, threat detection, and emergency escalation. Built for the Claude Code Hackathon.
 
+<p align="center">
+  <img src="docs/desktop-demo.gif" width="440" alt="Desktop walkthrough: a visitor is captured at the gate, the resident is notified, and the decision sets the gate status">
+  <img src="docs/mobile-demo.gif" width="250" alt="Mobile walkthrough: the same visitor notification and approve or deny action on a phone">
+</p>
+
+<p align="center"><sub>Desktop and mobile: visitor captured, resident notified, decision logged.</sub></p>
+
+Full recordings: [pitch video](https://drive.google.com/file/d/1ApsQh_ikc4vUgjZIEsNqmDqkxkNCtg2q/view) · [desktop demo](https://drive.google.com/file/d/1RY5VfVs28fxrf4mhaliWR6YIQqj6TJmX/view) · [mobile demo](https://drive.google.com/file/d/1TtYpnSKkB3QhGviaKopKL-XNuwP7ruUO/view)
+
 ## The Problem
 
 Private security in Nigerian gated estates has one failure point: the guard at the gate. He's underpaid, sometimes bribed, sometimes asleep. VIGIL replaces that single point of failure with a system that doesn't take money, doesn't get tired, and writes its own incident reports.
